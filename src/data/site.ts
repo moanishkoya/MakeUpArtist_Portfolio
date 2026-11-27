@@ -109,13 +109,13 @@ export const siteConfig: SiteConfig = {
   city: 'Hyderabad',
   serviceAreas: 'Hyderabad, Secunderabad & Destination Weddings Across India',
   phoneDisplay: '+91 98490 00000',
-  phoneRaw: '+919849000000',
-  whatsappNumber: '919849000000',
+  phoneRaw: '+918121128803',
+  whatsappNumber: '918121128803',
   whatsappDefaultMessage:
     'Hello Keerthi! I visited your portfolio and would love to enquire about makeup availability for my upcoming event.',
-  email: 'hello@keerthimakeovers.in',
+  email: 'blisskeerthi@gmail.com',
   instagramHandle: '@keerthimakeovers',
-  instagramUrl: 'https://instagram.com',
+  instagramUrl: 'https://www.instagram.com/keerthi__makeovers?cnvx=MWl0Y3J0bWt6OGttcw==',
   workingHours: 'Tue – Sun · 9:00 AM – 8:00 PM (Early Bridal Calls on Request)',
   mapEmbedUrl:
     'https://www.openstreetmap.org/export/embed.html?bbox=78.4700%2C17.4800%2C78.5250%2C17.5200&layer=mapnik',
@@ -268,49 +268,49 @@ export const siteConfig: SiteConfig = {
     ],
   },
   social: {
-    title: 'Follow the glow @keerthimakeovers',
+    title: 'Follow the glow @keerthi__makeovers',
     posts: [
       {
         id: 'ig-1',
         image:
           'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80',
         caption: 'Golden hour bridal portraits in Hyderabad',
-        url: 'https://instagram.com',
+        url: 'https://www.instagram.com/keerthi__makeovers/',
       },
       {
         id: 'ig-2',
         image:
           'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80',
         caption: 'Soft rose-gold shimmer for an intimate engagement',
-        url: 'https://instagram.com',
+        url: 'https://www.instagram.com/keerthi__makeovers/',
       },
       {
         id: 'ig-3',
         image:
           'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80',
         caption: 'Textured low bun adorned with fresh mogra buds',
-        url: 'https://instagram.com',
+        url: 'https://www.instagram.com/keerthi__makeovers/',
       },
       {
         id: 'ig-4',
         image:
           'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80',
         caption: 'Editorial glass-skin study in natural window light',
-        url: 'https://instagram.com',
+        url: 'https://www.instagram.com/keerthi__makeovers/',
       },
       {
         id: 'ig-5',
         image:
           'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80',
         caption: 'Inside the bridal kit: warm neutral pigments',
-        url: 'https://instagram.com',
+        url: 'https://www.instagram.com/keerthi__makeovers/',
       },
       {
         id: 'ig-6',
         image:
           'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80',
         caption: 'Pre-bridal radiance facial & lymphatic massage',
-        url: 'https://instagram.com',
+        url: 'https://www.instagram.com/keerthi__makeovers/',
       },
     ],
   },
